@@ -1,0 +1,9 @@
+# Ignorar la carpeta de dependencias de Composer
+/vendor/
+
+# Ignorar el script de seguridad para crear admin
+_crear_admin.php
+
+# (Opcional) Ignorar configuraciones de IDEs comunes
+.vscode/
+.idea
